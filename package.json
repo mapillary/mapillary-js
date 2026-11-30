@@ -108,5 +108,9 @@
     "README.md",
     "package.json",
     "tsconfig.json"
-  ]
+  ],
+  "resolutions": {
+    "@tootallnate/once": "^2.0.1",
+    "serialize-javascript": "^7.1.4"
+  }
 }
