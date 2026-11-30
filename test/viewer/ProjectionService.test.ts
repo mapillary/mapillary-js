@@ -1,3 +1,10 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
 import { FisheyeCamera, FISHEYE_CAMERA_TYPE } from "../../src/geometry/camera/FisheyeCamera";
 import { PerspectiveCamera, PERSPECTIVE_CAMERA_TYPE } from "../../src/geometry/camera/PerspectiveCamera";
 import { SphericalCamera, SPHERICAL_CAMERA_TYPE } from "../../src/geometry/camera/SphericalCamera";

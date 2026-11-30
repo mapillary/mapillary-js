@@ -1,3 +1,10 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
 import { Box3, Object3D, Ray, Vector3 } from "three";
 import { levelToRootBoundingBox } from "../../../../src/component/spatial/scene/SpatialOctreeMath";
 import { SpatialOctreeNode } from "../../../../src/component/spatial/scene/SpatialOctreeNode";

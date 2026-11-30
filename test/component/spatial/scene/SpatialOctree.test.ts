@@ -1,3 +1,10 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
 import { Material, Mesh, SphereGeometry, Vector3 } from "three";
 import { Object3D, Ray } from "three";
 import { SpatialOctree } from "../../../../src/component/spatial/scene/SpatialOctree";

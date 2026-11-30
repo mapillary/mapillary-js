@@ -1,4 +1,11 @@
 /**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+/**
  * Screen-space curtain with an optional soft edge.
  *
  * Shared GLSL for the curtain shaders; must follow the `curtain` uniform.

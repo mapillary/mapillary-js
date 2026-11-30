@@ -1,3 +1,10 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
 import { State } from "../../src/state/State";
 import { cameraControlsToState } from "../../src/viewer/Modes";
 import { CameraControls } from "../../src/viewer/enums/CameraControls";

@@ -1,4 +1,11 @@
 /**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+/**
  * Discrete zoom stops used by the zoom buttons and keyboard zoom.
  *
  * Each former power-of-two step (1x, 2x, 4x, 8x) is split in half, adding
