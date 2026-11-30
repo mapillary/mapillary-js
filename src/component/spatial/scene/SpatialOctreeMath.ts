@@ -1,3 +1,10 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
 // Level 0: 1 x 1 x 1 meter cubes
 export const OCTREE_ROOT_LEVEL = 14; // 16384 meters
 export const OCTREE_LEAF_LEVEL = 6; // 64 meters

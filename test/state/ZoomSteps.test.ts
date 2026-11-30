@@ -1,3 +1,10 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
 import { stepZoom, zoomStops } from "../../src/state/ZoomSteps";
 
 const scale = (zoom: number): number => Math.round(Math.pow(2, zoom) * 1000) / 1000;

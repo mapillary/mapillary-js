@@ -1,3 +1,10 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
 import { Transform } from "../../../src/geo/Transform";
 import { GeometryTagError } from "../../../src/component/tag/error/GeometryTagError";
 import { PointsGeometry } from "../../../src/component/tag/geometry/PointsGeometry";
